@@ -1,0 +1,59 @@
+# emf-testsuite
+
+The cross-platform, cross-language test suite for the Windows metafile
+family — EMF, WMF, and EMF+ — consumed by
+https://github.com/claricle/emf[the emf gem] (Ruby),
+https://github.com/claricle/emf-rs[emf-rs] (Rust), and any other
+consumer, in any language, on any platform.
+
+One corpus, one expectations manifest, many implementations. emf-rs is
+the reference engine (the oracle): its measured receipts over this corpus
+become the expectations recorded in `expectations/manifest.json`, and
+every other consumer must match them.
+
+## Layout
+
+```sh
+corpus/emf/         # real-world EMF files (valid and corrupt)
+corpus/wmf/         # placeable and standard WMF files
+corpus/synth/       # deterministic synthetic fixtures for every error path
+expectations/manifest.json  # per-fixture expectations from the emf-rs oracle
+script/refresh-from-emf-rs.sh  # re-emit the manifest from an emf-rs checkout
+script/validate.py            # corpus integrity check (no dependencies)
+```
+
+## The manifest
+
+One entry per fixture:
+
+```json
+{
+  "sha256": "…",      // corpus integrity
+  "size": 4200,
+  "parsed": true,     // whether the oracle accepts the file
+  "format": "emf",    // when parsed: emf, wmf, or emfplus
+  "records": 686,     // when parsed: the decoded record count
+  "round_trip_byte_identical": true,
+  "error": "UnexpectedEof"  // when rejected: the typed error
+}
+```
+
+Consumers must never panic on any corpus input: parse either succeeds or
+returns a typed error. A parsed fixture must decode exactly `records`
+records of the named `format`, and round-trip byte-identically where the
+oracle reports it.
+
+## Consuming the suite
+
+- **Rust** (`emf-rs`): the integration test locates the suite next to the
+  checkout (or `$EMF_TESTSUITE`).
+- **Ruby** (the emf gem): read `corpus/` and compare against the manifest.
+- **Any language**: run `script/validate.py` first to prove corpus
+  integrity, then run your codec against `corpus/`.
+
+## Development
+
+```sh
+EMF_RS=../emf-rs script/refresh-from-emf-rs.sh   # re-emit the manifest
+python3 script/validate.py                       # integrity check
+```

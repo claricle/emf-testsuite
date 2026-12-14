@@ -1,0 +1,340 @@
+{
+  "schema": 1,
+  "suite": "emf-testsuite",
+  "oracle": {
+    "engine": "emf-rs",
+    "version": "0.1.0"
+  },
+  "fixtures": {
+    "emf/corrupt/bad_corrupted_2014-12-02-215338.emf": {
+      "sha256": "88a0066eaa5b30b96137f69312963891154efc13ab0922b7073532aadc7b673a",
+      "size": 1444,
+      "parsed": false,
+      "error": "UnexpectedEof"
+    },
+    "emf/corrupt/bad_corrupted_2014-12-02-215400.emf": {
+      "sha256": "1595c39c22bb9ab0855d99d74da04644d057a20dd7dcd391c1c616ef8bfa846a",
+      "size": 912,
+      "parsed": false,
+      "error": "InvalidHeader"
+    },
+    "emf/corrupt/bad_corrupted_2014-12-02-215425.emf": {
+      "sha256": "cd22c1eff37105c233c145de4806cb0a960b66986b3e9975e56e68f58bea0433",
+      "size": 1880,
+      "parsed": true,
+      "format": "emf",
+      "records": 42,
+      "round_trip_byte_identical": true
+    },
+    "emf/corrupt/bad_corrupted_2014-12-02-215428.emf": {
+      "sha256": "fb2171310a7537165be53ee73a32050c925343bdca7e338ba1fa3337c994cf98",
+      "size": 1460,
+      "parsed": false,
+      "error": "BadSignature"
+    },
+    "emf/corrupt/bad_corrupted_2014-12-14-080539.emf": {
+      "sha256": "9120352cdaba9cb96cba369d7c57d5f0bba1c36613fff6446105d609ccf9e2d5",
+      "size": 2552,
+      "parsed": false,
+      "error": "InvalidHeader"
+    },
+    "emf/valid/EA-test-file-014.emf": {
+      "sha256": "0e1e5d1ee8c838009a13f47010186296962399b1959ac21b3d73093f91f2d0e8",
+      "size": 16312,
+      "parsed": true,
+      "format": "emf",
+      "records": 686,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-023.emf": {
+      "sha256": "0808af0dc0b25ba2568155f62d13c1f95eed1d72f8df642d6eb5ed938a9374fb",
+      "size": 656,
+      "parsed": true,
+      "format": "emf",
+      "records": 25,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-027.emf": {
+      "sha256": "8fe307c01224a5c0b81cb5f798cfd9e0884c58e38d045ac8dda320cc03bfdec9",
+      "size": 912,
+      "parsed": true,
+      "format": "emf",
+      "records": 18,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-028.emf": {
+      "sha256": "823f120d9d19505380906657c53d5a929a5b6a20cd852a2ddacd111286592322",
+      "size": 1148,
+      "parsed": true,
+      "format": "emf",
+      "records": 23,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-029.emf": {
+      "sha256": "f5bb2d263cf11683dde6c2d0a40b055e70a4ee092bd32249c3e04200548cfc88",
+      "size": 1112,
+      "parsed": true,
+      "format": "emf",
+      "records": 31,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-030.emf": {
+      "sha256": "4b6db6002bda38b62d44316772f7f588a618c8a1a8f5c0fe8ffc8f279404a36a",
+      "size": 268,
+      "parsed": true,
+      "format": "emf",
+      "records": 11,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-065.emf": {
+      "sha256": "782072e59dbe88893b0e143e28d7ab7e2d1f35effecf7266c07ef79c0a7cc16f",
+      "size": 480,
+      "parsed": true,
+      "format": "emf",
+      "records": 16,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-092.emf": {
+      "sha256": "d044489cc0451daec66d101b6cee8f59768f58f77a6ca0d0c70c7b391ee9acfa",
+      "size": 684,
+      "parsed": true,
+      "format": "emf",
+      "records": 32,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-124.emf": {
+      "sha256": "6808bd01cce9facd0a32f828bfb41ea67be222aa6891497bdd67933d2d802e3b",
+      "size": 688,
+      "parsed": true,
+      "format": "emf",
+      "records": 31,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-152.emf": {
+      "sha256": "856fccc9e8ade11076fdf013e64dac1e4ee0550c12d6109633df245c04addc52",
+      "size": 584,
+      "parsed": true,
+      "format": "emf",
+      "records": 20,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-153.emf": {
+      "sha256": "a082fa2ba3518b18d49f9322d9e0d12e1b8565badb301c3d1901745975f5127d",
+      "size": 612,
+      "parsed": true,
+      "format": "emf",
+      "records": 21,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-154.emf": {
+      "sha256": "cfebc69e5ecd63ac87b76d54a42c5a1057e1b4e855c0cf6836348872dc7ee1f5",
+      "size": 1008,
+      "parsed": true,
+      "format": "emf",
+      "records": 32,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-182.emf": {
+      "sha256": "ec21e3d00418466fa7cb351c7bc1fa025eb9a65b9970f008ec98166c7a65ea30",
+      "size": 44956,
+      "parsed": true,
+      "format": "emfplus",
+      "records": 892,
+      "round_trip_byte_identical": true
+    },
+    "emf/valid/test-184.emf": {
+      "sha256": "61cf5265e7815261b33a62452c905bba8a9524b732c684fcf7afd645d2c5eaa0",
+      "size": 2368,
+      "parsed": true,
+      "format": "emfplus",
+      "records": 49,
+      "round_trip_byte_identical": true
+    },
+    "synth/bad-signature.emf": {
+      "sha256": "c4d38c1467774961126996647a5f0a918a586c06af4ba4711a9956ca3cdb3d43",
+      "size": 276,
+      "parsed": false,
+      "error": "BadSignature"
+    },
+    "synth/description-out-of-range.emf": {
+      "sha256": "665b04a65502f9fbbc4a17982b35b5955805ce4da6431e702fc55252c6803742",
+      "size": 276,
+      "parsed": false,
+      "error": "InvalidHeader"
+    },
+    "synth/emfplus-dual.emf": {
+      "sha256": "279d09d5df2046692a42bf8737cbcac58b26d7fd7d0ae6c8e254b68dd8f15ae2",
+      "size": 216,
+      "parsed": true,
+      "format": "emfplus",
+      "records": 2,
+      "round_trip_byte_identical": true
+    },
+    "synth/header-size-too-large.emf": {
+      "sha256": "4e39438433892413012096dde6d936d451e6511b2184739a0c667efe36b66da8",
+      "size": 276,
+      "parsed": false,
+      "error": "UnexpectedEof"
+    },
+    "synth/minimal.emf": {
+      "sha256": "b37bd07f8e176d05fd27ed4efc0527a643951abe0047efab947d0e42d2b9c5dd",
+      "size": 276,
+      "parsed": true,
+      "format": "emf",
+      "records": 9,
+      "round_trip_byte_identical": true
+    },
+    "synth/missing-eof.emf": {
+      "sha256": "7d2cb103764461ecfb1d7257530993981d7525372e9b08c3227778c43acc53a1",
+      "size": 256,
+      "parsed": false,
+      "error": "MissingEof"
+    },
+    "synth/placeable-bad-checksum.wmf": {
+      "sha256": "dcbd2b330ea999fcf41ac56a80170aea0f7603dfb99ca023e268728cfca2c6d4",
+      "size": 148,
+      "parsed": true,
+      "format": "wmf",
+      "records": 8,
+      "round_trip_byte_identical": true
+    },
+    "synth/placeable-polygon.wmf": {
+      "sha256": "4dd5f7fc30cdd67d5bde98320e242ab9e5839e67f2cfc58fa7c2d794c527813c",
+      "size": 148,
+      "parsed": true,
+      "format": "wmf",
+      "records": 8,
+      "round_trip_byte_identical": true
+    },
+    "synth/record-size-past-eof.emf": {
+      "sha256": "37b3d9a57af4d7346a83482a93a854e969ae1f06914e9276269939de4d053e16",
+      "size": 276,
+      "parsed": false,
+      "error": "UnexpectedEof"
+    },
+    "synth/record-size-too-small.emf": {
+      "sha256": "75d2d93f37ce79579c5453ce2e66296e23a886ddfcb31a3327eb967f5141f67e",
+      "size": 276,
+      "parsed": false,
+      "error": "InvalidRecordSize"
+    },
+    "synth/record-size-unaligned.emf": {
+      "sha256": "aab98642038c53bad387678596cceec9cb9bd96329d58b0b25bd96390fe727f7",
+      "size": 276,
+      "parsed": false,
+      "error": "MisalignedSize"
+    },
+    "synth/standard-polygon.wmf": {
+      "sha256": "c3d27b35d714c7b46e966cf8ea95f8998bf56bc52d9e5d80a7ffa43856d1f145",
+      "size": 126,
+      "parsed": true,
+      "format": "wmf",
+      "records": 8,
+      "round_trip_byte_identical": true
+    },
+    "synth/trailing-bytes.emf": {
+      "sha256": "683165d7d058a58c3147c051a1bd5ad13aa3e26bc2b4b249ea1f46350e495919",
+      "size": 280,
+      "parsed": true,
+      "format": "emf",
+      "records": 9,
+      "round_trip_byte_identical": true
+    },
+    "synth/truncated-record-header.emf": {
+      "sha256": "1f686543ae6c15fcc4edb3bce95f82e93b0f6b652b6c8c1b8b86b6e90b94e018",
+      "size": 274,
+      "parsed": false,
+      "error": "UnexpectedEof"
+    },
+    "synth/truncated-record.emf": {
+      "sha256": "28128096a9f78a6120cb95988ef880cd288bf4f062a05fe5ea69f9a5ab491df2",
+      "size": 272,
+      "parsed": false,
+      "error": "UnexpectedEof"
+    },
+    "synth/wmf-bad-header-size.wmf": {
+      "sha256": "b424a63ca69eae8ca54c678357a743079ade38f51c6f1d561a46420e30bf5c73",
+      "size": 148,
+      "parsed": false,
+      "error": "InvalidHeader"
+    },
+    "synth/wmf-bad-metafile-type.wmf": {
+      "sha256": "4e591d033e8059844d20d39e9dc27636d572c60057062f23130e899cb9c67eb2",
+      "size": 148,
+      "parsed": false,
+      "error": "InvalidHeader"
+    },
+    "synth/wmf-bad-version.wmf": {
+      "sha256": "f700022253ad98342b7aff94c8c3ae2e56184db6fc3c632accb1e42857035b44",
+      "size": 148,
+      "parsed": false,
+      "error": "InvalidHeader"
+    },
+    "synth/wmf-missing-eof.wmf": {
+      "sha256": "9cb468155fea59ed465c60205376a1f5cf429e0b7c9fafc4002dbe0d374eb892",
+      "size": 142,
+      "parsed": false,
+      "error": "MissingEof"
+    },
+    "synth/wmf-placeable-truncated-header.wmf": {
+      "sha256": "def5c9998fcf1ad19b66334b62cc3dc1c3d6a52557ccc8c6b551f58116ee3590",
+      "size": 18,
+      "parsed": false,
+      "error": "UnexpectedEof"
+    },
+    "synth/wmf-record-size-past-eof.wmf": {
+      "sha256": "9514bee17d2d1a16678c58920e71b366dfffa86b82047db03dc82731d72a0511",
+      "size": 148,
+      "parsed": false,
+      "error": "UnexpectedEof"
+    },
+    "synth/wmf-record-size-too-small.wmf": {
+      "sha256": "d62071ed5434274cedab1aa4406c69505496fc21c583ca1e9ed04b780eee932c",
+      "size": 148,
+      "parsed": false,
+      "error": "InvalidRecordSize"
+    },
+    "synth/wmf-record-size-understates-params.wmf": {
+      "sha256": "36ba2fc47f0226471efd1c6168bc52169035c96ec9f9fcc5dccb2d408d332d9f",
+      "size": 148,
+      "parsed": false,
+      "error": "InvalidRecordSize"
+    },
+    "synth/wmf-standard-bad-header-size.wmf": {
+      "sha256": "aad55b54fb070e05fb16a50a95f6b27cf330a4a3cfdeb82051dcecbec05f52b5",
+      "size": 126,
+      "parsed": false,
+      "error": "BadSignature"
+    },
+    "synth/wmf-trailing-bytes.wmf": {
+      "sha256": "62b7db73ee150232121cd8bab40a34ceaf26f0d8f1beec50ac8430c3f0560ec0",
+      "size": 154,
+      "parsed": true,
+      "format": "wmf",
+      "records": 8,
+      "round_trip_byte_identical": true
+    },
+    "synth/wmf-truncated-record.wmf": {
+      "sha256": "d49319bbd18bd3db39b98cf2087fc9c8c9d9e416d41838de9b448c41c3a64756",
+      "size": 145,
+      "parsed": false,
+      "error": "UnexpectedEof"
+    },
+    "wmf/valid/placeable-line.wmf": {
+      "sha256": "72989db137560ed813c0ca0e0f7622bb91daf50a7ca914a8755b06c0e8ba27e3",
+      "size": 76,
+      "parsed": true,
+      "format": "wmf",
+      "records": 4,
+      "round_trip_byte_identical": true
+    },
+    "wmf/valid/standard-line.wmf": {
+      "sha256": "d5f8cb32910815e9c4a536f7fb9cf6b9332fbc81a9b9ca8d8e9fd673d6fcc7a3",
+      "size": 54,
+      "parsed": true,
+      "format": "wmf",
+      "records": 4,
+      "round_trip_byte_identical": true
+    }
+  }
+}

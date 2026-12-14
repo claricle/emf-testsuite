@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 script/validate.py
+
+  oracle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: emf-testsuite
+      - uses: actions/checkout@v6
+        with:
+          repository: claricle/emf-rs
+          path: emf-rs
+      - uses: dtolnay/rust-toolchain@stable
+      - run: python3 script/validate.py
+        working-directory: emf-testsuite
+      - name: Re-emit the manifest from the emf-rs oracle
+        working-directory: emf-testsuite
+        run: EMF_RS="$GITHUB_WORKSPACE/emf-rs" script/refresh-from-emf-rs.sh
+      - name: The committed manifest matches the oracle
+        working-directory: emf-testsuite
+        run: git diff --exit-code expectations/manifest.json
